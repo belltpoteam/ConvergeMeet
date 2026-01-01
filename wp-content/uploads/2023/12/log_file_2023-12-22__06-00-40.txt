@@ -1,0 +1,26 @@
+
+---Downloaded files---
+The import files for: Demo Import were successfully downloaded!
+Initial max execution time = 5000
+Files info:
+Site URL = https://convergemeet.com
+Data file = /home/yskmuesu/domains/convergemeet.com/public_html/wp-content/themes/imevent/demo_import/demo-content.xml
+Widget file = not defined!
+Customizer file = not defined!
+Redux files:
+theme_option -> /home/yskmuesu/domains/convergemeet.com/public_html/wp-content/themes/imevent/demo_import/redux.json 
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing Redux settings---
+Redux settings import for: theme_option finished successfully!
+
+---ocdi/after_import---
+
